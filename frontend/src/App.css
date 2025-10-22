@@ -1,22 +1,24 @@
 :root {
-  /* Backgrounds - Dark Theme Foundation */
+  /* Backgrounds - Cyber Black Theme */
   --bg-primary: #000000;
-  --bg-secondary: #121212;
-  --bg-overlay: rgba(255, 255, 255, 0.1);
+  --bg-secondary: #0A0A0A;
+  --bg-overlay: rgba(255, 255, 255, 0.05);
   
-  /* Text - High Contrast for Dark Theme */
+  /* Text - High Contrast Cyber Theme */
   --text-primary: #FFFFFF;
-  --text-secondary: rgba(255, 255, 255, 0.85);
-  --text-muted: #4D4D4D;
+  --text-secondary: rgba(255, 255, 255, 0.9);
+  --text-muted: #666666;
   
-  /* Borders - Subtle Dark Theme */
-  --border-subtle: rgba(255, 255, 255, 0.25);
-  --border-medium: rgba(255, 255, 255, 0.4);
+  /* Borders - Cyber White/Gray */
+  --border-subtle: rgba(255, 255, 255, 0.2);
+  --border-medium: rgba(255, 255, 255, 0.5);
+  --border-bright: #FFFFFF;
   
-  /* MAIN ACCENT COLORS - Brand Colors Only */
-  --brand-primary: #00FFD1;
-  --brand-hover: rgba(0, 255, 209, 0.1);
-  --brand-active: #6FD2C0;
+  /* CYBER BLACK & WHITE THEME */
+  --brand-primary: #FFFFFF;
+  --brand-hover: rgba(255, 255, 255, 0.1);
+  --brand-active: #CCCCCC;
+  --accent-gray: #333333;
 }
 
 body {
