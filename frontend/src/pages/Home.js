@@ -71,30 +71,27 @@ const Home = () => {
         </div>
         
         <div className="dark-grid">
-          <div className="dark-hover" style={{ 
+          <div className="dark-hover cyber-border" style={{ 
             background: 'var(--bg-secondary)',
-            padding: '40px',
-            border: '1px solid var(--border-subtle)'
+            padding: '40px'
           }}>
             <Zap size={48} style={{ color: 'var(--brand-primary)', marginBottom: '24px' }} />
             <h3 className="heading-2" style={{ marginBottom: '16px' }}>Lightning Fast</h3>
             <p className="body-medium">Ultra-fast transactions with minimal fees powered by advanced blockchain technology.</p>
           </div>
           
-          <div className="dark-hover" style={{ 
+          <div className="dark-hover cyber-border" style={{ 
             background: 'var(--bg-secondary)',
-            padding: '40px',
-            border: '1px solid var(--border-subtle)'
+            padding: '40px'
           }}>
             <Shield size={48} style={{ color: 'var(--brand-primary)', marginBottom: '24px' }} />
             <h3 className="heading-2" style={{ marginBottom: '16px' }}>Secure & Reliable</h3>
             <p className="body-medium">Bank-level security with decentralized architecture ensuring maximum protection.</p>
           </div>
           
-          <div className="dark-hover" style={{ 
+          <div className="dark-hover cyber-border" style={{ 
             background: 'var(--bg-secondary)',
-            padding: '40px',
-            border: '1px solid var(--border-subtle)'
+            padding: '40px'
           }}>
             <TrendingUp size={48} style={{ color: 'var(--brand-primary)', marginBottom: '24px' }} />
             <h3 className="heading-2" style={{ marginBottom: '16px' }}>Deflationary Model</h3>
