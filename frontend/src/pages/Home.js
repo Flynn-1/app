@@ -59,7 +59,7 @@ const Home = () => {
       {/* Features Section */}
       <section style={{ padding: '100px 7.6923%' }}>
         <div style={{ textAlign: 'center', marginBottom: '80px' }}>
-          <h2 className="display-medium">Why Choose CYLRC?</h2>
+          <h2 className="display-medium cyber-text">Why Choose CYLRC?</h2>
           <p className="body-large" style={{ 
             marginTop: '20px',
             color: 'var(--text-secondary)',
