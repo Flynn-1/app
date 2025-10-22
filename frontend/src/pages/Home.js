@@ -17,8 +17,8 @@ const Home = () => {
           paddingRight: '60px',
           maxWidth: '600px'
         }}>
-          <h1 className="display-huge" style={{ marginBottom: '24px' }}>
-            Welcome to <span style={{ color: 'var(--brand-primary)' }}>CYLRC</span>
+          <h1 className="display-huge cyber-text" style={{ marginBottom: '24px' }}>
+            Welcome to <span style={{ color: 'var(--brand-primary)' }} className="cyber-glow">CYLRC</span>
           </h1>
           <p className="body-large" style={{ 
             marginBottom: '40px',
