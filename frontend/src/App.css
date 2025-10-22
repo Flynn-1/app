@@ -354,9 +354,10 @@ body {
 
 .stat-number {
   font-size: 36px;
-  font-weight: 600;
+  font-weight: 700;
   color: var(--brand-primary);
   display: block;
+  letter-spacing: 1px;
 }
 
 .stat-label {
