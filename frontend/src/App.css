@@ -151,7 +151,8 @@ body {
 }
 
 .dark-nav-link.active {
-  color: var(--brand-active);
+  color: var(--brand-primary);
+  border-bottom: 2px solid var(--brand-primary);
 }
 
 /* Layout System - Dark Theme Grid */
