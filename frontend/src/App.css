@@ -246,23 +246,24 @@ body {
   color: var(--text-muted); 
 }
 
-/* Dark theme animations - smooth and subtle */
+/* Cyber theme animations - sharp and precise */
 .dark-transition {
-  transition: all 0.4s ease-in-out;
+  transition: all 0.3s ease-in-out;
 }
 
 .dark-hover:hover {
   transform: translateY(-2px);
-  box-shadow: 0 8px 32px rgba(0, 255, 209, 0.2);
+  box-shadow: 0 8px 32px rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.3);
 }
 
 .dark-button-animate {
-  transition: all 0.4s ease-in-out;
+  transition: all 0.3s ease-in-out;
 }
 
 .dark-button-animate:hover {
   transform: scale(1.02);
-  box-shadow: 0 0 20px rgba(0, 255, 209, 0.3);
+  box-shadow: 0 0 30px rgba(255, 255, 255, 0.2);
 }
 
 /* Responsive Design - Dark Theme Breakpoints */
